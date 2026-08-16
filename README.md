@@ -41,10 +41,22 @@ IT student, software engineer, and game developer working at the intersection of
 
 ## Tech Stack
 
+### 💻 Languages
+
 <p>
-  <a href="#"><img src="https://skillicons.dev/icons?i=cs,python,java,javascript,typescript,php,html,css&theme=dark" alt="languages"/></a><br/>
-  <a href="#"><img src="https://skillicons.dev/icons?i=unity,blender,react,nextjs,tailwind,mysql,sqlite&theme=dark" alt="tools"/></a><br/>
-  <a href="#"><img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux&theme=dark" alt="devtools"/></a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=cs,python,java,javascript,typescript,php,html,css&theme=dark" alt="languages"/></a>
+</p>
+
+### 🧩 Frameworks & Libraries
+
+<p>
+  <a href="#"><img src="https://skillicons.dev/icons?i=unity,react,nextjs,tailwind,fastapi,nodejs&theme=dark" alt="frameworks"/></a>
+</p>
+
+### 🗄️ Databases & Dev Tools
+
+<p>
+  <a href="#"><img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,figma,linux&theme=dark" alt="tools"/></a>
 </p>
 
 ---
@@ -72,8 +84,9 @@ IT student, software engineer, and game developer working at the intersection of
 ## GitHub Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=trookish&show_icons=true&theme=algolia&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trookish&layout=compact&theme=algolia&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Languages"/>
+  <img height="160" src="https://github-stats-extended.vercel.app/api?username=trookish&show_icons=true&theme=algolia&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&include_all_commits=true" alt="Stats"/>
+  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=trookish&layout=compact&theme=algolia&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Languages"/>
+  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=trookish&theme=algolia&hide_border=true" alt="Streak"/>
 </p>
 
 ---
