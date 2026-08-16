@@ -26,7 +26,7 @@
 
 ## About
 
-IT student, software engineer, and game developer working at the intersection of **interactive entertainment** and **applied AI**. I build games with emergent mechanics, AI tools that augment creativity, and backend systems that scale. Currently exploring **game AI**, **LLMs**, and **rendering techniques**.
+IT graduand, software engineer, and game developer working at the intersection of **interactive entertainment** and **applied AI**. I build games with emergent mechanics, AI tools that augment creativity, and backend systems that scale. Currently exploring **game AI**, **LLMs**, and **rendering techniques**.
 
 ---
 
