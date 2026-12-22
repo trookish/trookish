@@ -1,11 +1,7 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:4f46e5&height=200&section=header&text=Turki%20AlShaalan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Building%20games,%20AI%20systems,%20and%20software%20that%20feels%20alive&descSize=16&descAlignY=60&animation=fadeIn" alt="Turki AlShaalan"/>
-
-<a href="https://github.com/trookish">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=A5B4FC&center=true&vCenter=true&width=560&lines=Game+Developer+%F0%9F%8E%AE;Software+Engineer+%F0%9F%9B%A0%EF%B8%8F;AI+Enthusiast+%F0%9F%A7%A0;IT+Graduand+%F0%9F%8E%93" alt="Typing SVG"/>
-</a>
+<a href="https://github.com/trookish"><img width="100%" src="./assets/header.svg" alt="Turki AlShaalan: game developer, software engineer, AI enthusiast"/></a>
 
 <br/>
 
@@ -51,7 +47,7 @@ I build games with emergent mechanics, AI tools that augment creativity, and bac
 
 </div>
 
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt=""/>
+<br/>
 
 <!-- ═══════════════════════════  TECH STACK  ═══════════════════════════ -->
 <h2 align="center">⚡ Tech Stack</h2>
@@ -66,7 +62,7 @@ I build games with emergent mechanics, AI tools that augment creativity, and bac
 
 </div>
 
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt=""/>
+<br/>
 
 <!-- ═══════════════════════════  PROJECTS  ═══════════════════════════ -->
 <h2 align="center">🚀 Featured Projects</h2>
@@ -128,7 +124,7 @@ Console restaurant manager with a tree-structured menu, drink vending machine an
 </tr>
 </table>
 
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt=""/>
+<br/>
 
 <!-- ═══════════════════════════  STATS  ═══════════════════════════ -->
 <h2 align="center">📊 GitHub Stats</h2>
@@ -145,4 +141,6 @@ Console restaurant manager with a tree-structured menu, drink vending machine an
 </div>
 
 <!-- ═══════════════════════════  FOOTER  ═══════════════════════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:1f2937,100:0d1117&height=120&section=footer" alt=""/>
+<div align="center">
+<img width="100%" src="./assets/footer.svg" alt="Thanks for stopping by"/>
+</div>
