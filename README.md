@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <div align="center">
 
-<a href="https://github.com/trookish"><img width="100%" src="./assets/header.svg" alt="Turki AlShaalan: game developer, software engineer, AI enthusiast"/></a>
+<a href="https://github.com/trookish"><img width="100%" src="./assets/header.svg" alt="trookish: game developer, software engineer, AI enthusiast"/></a>
 
 <br/>
 
